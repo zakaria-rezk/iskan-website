@@ -38,7 +38,7 @@ export default function Pricing({ project, t, locale }) {
           <span><b>{pay.down}%</b> {t.down}</span>
           <i className="pay__line" />
           <span>
-            {t.rest} {pay.every > 1 ? `${pay.every} ${t.monthsUnit} / ${t.months} ${t.months}` : `${pay.months} ${t.months}`}
+            {t.rest} {locale === "ar" ? `على ${pay.months} شهر` : `over ${pay.months} months`}
           </span>
         </div>
         <p className="small muted">

@@ -273,12 +273,12 @@ ul { margin: 0; padding: 0; list-style: none; }
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(to top, rgba(10, 22, 40, 0.96) 4%, rgba(10, 22, 40, 0.55) 42%, rgba(10, 22, 40, 0.24) 72%, rgba(10, 22, 40, 0.5) 100%),
+    linear-gradient(to top, rgba(10, 22, 40, 0.96) 4%, rgba(10, 22, 40, 0.55) 42%, rgba(10, 22, 40, 0.28) 74%, rgba(10, 22, 40, 0.42) 100%),
     linear-gradient(to right, rgba(10, 22, 40, 0.7), rgba(10, 22, 40, 0) 55%);
 }
 [dir="rtl"] .hero__scrim {
   background:
-    linear-gradient(to top, rgba(10, 22, 40, 0.96) 4%, rgba(10, 22, 40, 0.55) 42%, rgba(10, 22, 40, 0.24) 72%, rgba(10, 22, 40, 0.5) 100%),
+    linear-gradient(to top, rgba(10, 22, 40, 0.96) 4%, rgba(10, 22, 40, 0.55) 42%, rgba(10, 22, 40, 0.28) 74%, rgba(10, 22, 40, 0.42) 100%),
     linear-gradient(to left, rgba(10, 22, 40, 0.7), rgba(10, 22, 40, 0) 55%);
 }
 .hero__frame {
