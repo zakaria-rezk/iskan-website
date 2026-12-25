@@ -105,8 +105,10 @@ export default function SimpleProject({ project, t, locale }) {
       <section className="s-sec s-sec--navy">
         <div className="wrap">
           <h2 className="s-h2">{locale === "ar" ? "السعر والسداد" : "Price and payment"}</h2>
-          <p className="s-big">
-            {t.from} <b>{price}</b> {t.egp}
+          <p className="s-big">{t.from}</p>
+          <p className="s-price">
+            <b>{price}</b>
+            <span>{t.egp}</span>
           </p>
           <ul className="s-rows">
             {project.pricing.tiers.map((tier, i) => (
