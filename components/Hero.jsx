@@ -26,14 +26,6 @@ export default function Hero({ project, t, locale }) {
       <div className="hero__scrim" />
       <div className="hero__frame" />
       <div className="hero__content">
-        <div className="hero__brand fade-up" style={{ "--d": "0.05s" }}>
-          <Image src="/brand/logo-mark.png" alt="" width={60} height={33} style={{ height: "auto" }} priority />
-          <span className="hero__brandline">
-            <span className="hero__brandword">iSKAN</span>
-            <span className="hero__brandsub">{locale === "ar" ? "للتطوير العقاري" : "REAL ESTATE DEVELOPMENT"}</span>
-          </span>
-        </div>
-
         <span className="eyebrow fade-up" style={{ "--d": "0.15s" }}>
           {locale === "ar" ? "مشروعات في الغردقة" : "Projects in Hurghada"}
         </span>
