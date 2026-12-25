@@ -149,9 +149,12 @@ export const projects = [
       en: "InterContinental area, Hurghada",
     },
     shortLocation: { ar: "الإنتركونتيننتال، الغردقة", en: "InterContinental, Hurghada" },
-    hero: null,
+    hero: "/projects/intercontinental/hero.jpg",
     heroSmall: null,
-    heroAlt: null,
+    heroAlt: {
+      ar: "واجهة مشروع الإنتركونتيننتال في المساء",
+      en: "InterContinental project facade at dusk",
+    },
     intro: {
       ar: "في واحدة من أرقى مناطق الغردقة، منطقة الإنتركونتيننتال، بإطلالة مباشرة على حمام السباحة. دقيقتان من الممشى السياحي، وخمس دقائق من مطار الغردقة، وخطوات من القنصلية الروسية. المشروع على ثلاثة شوارع بواجهات 15 و25 و40 متر.",
       en: "In one of the most upscale parts of Hurghada, the InterContinental area, with a direct pool view. Two minutes from the tourist promenade, five minutes from Hurghada airport, and steps from the Russian consulate. The project sits on three streets with frontages of 15, 25 and 40 metres.",
