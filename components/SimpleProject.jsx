@@ -96,7 +96,7 @@ export default function SimpleProject({ project, t, locale }) {
           )}
           {extra.length > 0 && (
             <p className="s-note">
-              {t.otherSizes}: {extra.map((s) => `${s} ${t.sqm}`).join(" · ")}
+              {t.otherSizes}: {extra.map((s) => `${s} ${t.sqm}`).join(locale === "ar" ? "، " : ", ")}
             </p>
           )}
         </div>

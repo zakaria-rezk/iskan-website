@@ -672,7 +672,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .s-page { padding-block-end: 5.2rem; }
 .shero { position: relative; display: flex; align-items: flex-end; min-height: min(86vh, 680px); overflow: hidden; color: var(--ivory); background: var(--navy); }
 .shero__media { position: absolute; inset: 0; }
-.shero__grad { position: absolute; inset: 0; background: linear-gradient(to top, rgba(6, 13, 24, 0.95) 6%, rgba(6, 13, 24, 0.6) 44%, rgba(6, 13, 24, 0.14) 84%); }
+.shero__grad { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(6, 13, 24, 0.6) 0%, rgba(6, 13, 24, 0) 26%), linear-gradient(to top, rgba(6, 13, 24, 0.95) 6%, rgba(6, 13, 24, 0.6) 44%, rgba(6, 13, 24, 0.12) 86%); }
 .shero--type { min-height: min(42vh, 340px); background: radial-gradient(120% 90% at 100% 0%, rgba(201, 164, 92, 0.18), transparent 62%), linear-gradient(160deg, #12243c, #0a1628 70%); }
 .shero__mark { position: absolute; inset-block-start: 50%; inset-inline-start: 50%; transform: translate(-50%, -50%); width: 58%; max-width: 420px; height: auto; opacity: 0.12; }
 .shero__in { position: relative; width: 100%; padding-block: clamp(1.4rem, 4vw, 3rem); }
