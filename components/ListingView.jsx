@@ -33,6 +33,11 @@ export default function ListingView({ listing, t, locale }) {
                 <Icon name="pin" size={18} />
                 {listing.location[locale]}
               </p>
+              {listing.price ? (
+                <p className="lcard__price">
+                  {t.price} <b>{listing.price.toLocaleString("en-US")}</b> {t.egp}
+                </p>
+              ) : null}
               <div className="facts" style={{ borderTopColor: "var(--navy-line)" }}>
                 {listing.facts.map((f, i) => (
                   <div className="fact" key={i} data-reveal style={{ "--d": `${i * 0.05}s` }}>

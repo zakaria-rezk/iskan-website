@@ -717,6 +717,9 @@ html.no-anim [data-reveal] { animation: none !important; transition: none !impor
 @media (min-width: 860px) { .lcard--simple { grid-template-columns: 0.8fr 1fr; } }
 .lcard--simple .lcard__poster img { max-height: 78vh; object-fit: contain; }
 
+.lcard__price { margin: 0.9rem 0 1.4rem; font-size: clamp(0.95rem, 2.6vw, 1.05rem); color: var(--cream-text); }
+.lcard__price b { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.8rem, 6.4vw, 2.5rem); color: var(--gold-2); margin-inline: 0.15rem; white-space: nowrap; }
+.lcard__price--card { margin: 0.7rem 0 0; }
 .s-price { display: flex; align-items: baseline; gap: 0.45rem; margin: 0; }
 .s-price b { font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 7.5vw, 3.2rem); color: var(--gold-2); }
 .s-price span { font-size: clamp(0.95rem, 2.6vw, 1.05rem); color: var(--cream-text); }

@@ -14,6 +14,7 @@ export const listings = [
       en: "Poster for the 80 m² studio in Al Qiyadat, cash sale",
     },
     area: 80,
+    price: 800000,
     layout: { ar: "غرفة، ريسبشن، مطبخ، حمام", en: "Room, living room, kitchen, bathroom" },
     finish: { ar: "على الطوب، بدون تشطيب", en: "Unfinished, brick only" },
     terms: { ar: "بيع كاش", en: "Cash sale" },

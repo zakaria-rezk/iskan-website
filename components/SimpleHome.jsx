@@ -45,6 +45,11 @@ export default function SimpleHome({ t, locale }) {
               <div>
                 <h3 className="s-h3">{l.name[locale]}</h3>
                 <p className="s-lead s-lead--cream">{l.location[locale]}</p>
+                {l.price ? (
+                  <p className="lcard__price lcard__price--card">
+                    {t.price} <b>{l.price.toLocaleString("en-US")}</b> {t.egp}
+                  </p>
+                ) : null}
                 <Link href={`${base}/listings/${l.slug}`} className="btn btn--solid" style={{ marginBlockStart: "1.6rem" }}>
                   {t.seeListing}
                   <Icon name="arrow" size={16} />
