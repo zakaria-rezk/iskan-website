@@ -23,11 +23,7 @@ export default function ProjectCard({ project, t, locale, base }) {
               <span>{t.projectNo} {String(project.order).padStart(2, "0")}</span>
               <span>{t.deliverySoon}</span>
             </div>
-            <div>
-              <div className="tcard__name">{project.name[locale]}</div>
-              <div className="tcard__loc">{project.shortLocation[locale]}</div>
-              <div className="tcard__lines"><i /><i /><i /></div>
-            </div>
+            <div className="tcard__lines"><i /><i /><i /></div>
           </div>
         )}
       </div>
