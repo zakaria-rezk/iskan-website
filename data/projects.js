@@ -140,6 +140,8 @@ export const projects = [
   },
   {
     slug: "intercontinental",
+    featured: false,
+    order: 3,
     name: { ar: "مشروع الإنتركونتيننتال", en: "InterContinental Project" },
     tagline: { ar: "إطلالة مباشرة على حمام السباحة", en: "Direct pool view" },
     location: {
