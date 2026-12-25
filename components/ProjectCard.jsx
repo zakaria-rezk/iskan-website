@@ -23,13 +23,16 @@ export default function ProjectCard({ project, t, locale, base }) {
               <span>{t.projectNo} {String(project.order).padStart(2, "0")}</span>
               <span>{t.deliverySoon}</span>
             </div>
+            <div className="tcard__cover">
+              <span className="tcard__name">{project.name[locale]}</span>
+            </div>
             <div className="tcard__lines"><i /><i /><i /></div>
           </div>
         )}
       </div>
       <div className="pcard__body">
         <span className="pcard__loc">{project.shortLocation[locale]}</span>
-        <span className="pcard__name">{project.name[locale]}</span>
+        {project.hero && <span className="pcard__name">{project.name[locale]}</span>}
         <span className="small muted">{project.tagline[locale]}</span>
         <div className="pcard__foot">
           <span className="pcard__price">

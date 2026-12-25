@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import ProjectView from "../../../../components/ProjectView";
+import Simple from "../../../../components/SimpleProject";
 import { projects, getProject } from "../../../../data/projects";
 import { t } from "../../../../data/site";
 
@@ -22,5 +22,5 @@ export default async function Page({ params }) {
   const { slug } = await params;
   const p = getProject(slug);
   if (!p) notFound();
-  return <ProjectView project={p} t={t.ar} locale="ar" />;
+  return <Simple project={p} t={t.ar} locale="ar" />;
 }
