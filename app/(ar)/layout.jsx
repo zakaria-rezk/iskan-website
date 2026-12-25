@@ -27,6 +27,12 @@ export default function ArLayout({ children }) {
   return (
     <html lang="ar" dir="rtl" className={fontClass}>
       <body>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){document.documentElement.classList.add('reveal')}}catch(e){}",
+          }}
+        />
         <Header locale="ar" t={t.ar} base="" />
         <main>{children}</main>
         <Footer t={t.ar} locale="ar" base="" />

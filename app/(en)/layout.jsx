@@ -27,6 +27,12 @@ export default function EnLayout({ children }) {
   return (
     <html lang="en" dir="ltr" className={fontClass}>
       <body>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){document.documentElement.classList.add('reveal')}}catch(e){}",
+          }}
+        />
         <Header locale="en" t={t.en} base="/en" />
         <main>{children}</main>
         <Footer t={t.en} locale="en" base="/en" />
