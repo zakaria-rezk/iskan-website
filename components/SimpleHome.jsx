@@ -42,7 +42,7 @@ export default function SimpleHome({ t, locale }) {
                   style={{ width: "100%", height: "auto" }}
                 />
               </Link>
-              <div>
+              <div className="lcard__body">
                 <h3 className="s-h3">{l.name[locale]}</h3>
                 <p className="s-lead s-lead--cream">{l.location[locale]}</p>
                 {l.price ? (
